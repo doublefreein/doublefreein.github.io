@@ -21,18 +21,18 @@ against it.
 
 ## Doublefree Tags
 
-![Striped crochet cardigan on a wooden hanger (background edited)](/assets/images/tags/rujula-cardigan.jpg)
+![A Doublefree tag: a stainless-steel square with a QR code and the Doublefree logo at its centre](/assets/images/tags/DF-CRO-26-0001-tag.svg){: width="240"}
 
-A tag on every handmade piece that opens its public record: who made it,
-from what, what the materials cost and what the makers were paid, with
-photos from each stage of the making. Entries are never rewritten, and
-anyone can check the record themselves.
+A stainless-steel tag fixed onto a handmade piece for life. Scan its QR
+code to open the piece's public record: who made it, from what, what the
+materials cost and what the makers were paid, with photos from each stage
+of the making. Entries are never rewritten, and anyone can check the record
+themselves.
 
-Our first passport is a striped cardigan Rujula crocheted in Pune over
-ten days, from ₹672 of yarn.
+The first tag, for a crocheted cardigan, is designed and being made.
 
-[See the cardigan's passport](/tags/DF-CRO-26-0001/){: .btn .btn--primary}
-[Look up a tag](/tags/){: .btn .btn--inverse}
+[How Doublefree Tags works](/projects/tags/){: .btn .btn--primary}
+[Look up a tag](https://doublefree.in/tags/){: .btn .btn--inverse}
 
 ## Doublefree Free-Repairable Desktop
 
