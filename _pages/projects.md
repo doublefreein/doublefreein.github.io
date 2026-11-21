@@ -19,6 +19,21 @@ against it.
 [See the project](https://doublefree.in/advait/){: .btn .btn--primary}
 [Why mud, soil & lime](/sustainability/MudSoilLime/){: .btn .btn--inverse}
 
+## Doublefree Tags
+
+![Striped crochet cardigan on a wooden hanger (background edited)](/assets/images/tags/rujula-cardigan.jpg)
+
+A tag on every handmade piece that opens its public record: who made it,
+from what, what the materials cost and what the makers were paid, with
+photos from each stage of the making. Entries are never rewritten, and
+anyone can check the record themselves.
+
+Our first passport is a striped cardigan Rujula crocheted in Pune over
+ten days, from ₹672 of yarn.
+
+[See the cardigan's passport](/tags/DF-CRO-26-0001/){: .btn .btn--primary}
+[Look up a tag](/tags/){: .btn .btn--inverse}
+
 ## Doublefree Free-Repairable Desktop
 
 A desktop computer built on four principles: user freedom, repairability,
