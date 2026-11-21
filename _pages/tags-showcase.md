@@ -60,8 +60,10 @@ present when they were taken.
    the piece's public log. The maker confirms their role, their pay and what
    is shown about them.
 3. **Tagged.** The piece gets its own tag in SS 316 stainless steel, with
-   the QR code marked into the metal by fibre laser so it survives washing
-   and wear. Textiles are sewn through a hole in each corner. A photo of the
+   the QR code marked into the metal by fibre laser so it survives washing,
+   weather and wear. It is fixed in the way that suits the craft: sewn into
+   a seam on textiles, pinned or screwed onto wood and bamboo, fixed to the
+   back of a painting's frame, or set into the piece itself. A photo of the
    tag going on is added to the record, which ties this tag to this piece.
 
 ## Check a record yourself
