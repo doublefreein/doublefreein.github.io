@@ -1,0 +1,2 @@
+Sitemap: https://doublefree.in/sitemap.xml
+Sitemap: https://doublefree.in/advait/sitemap-index.xml
